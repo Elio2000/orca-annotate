@@ -1,0 +1,55 @@
+{
+  "$schema": "https://raw.githubusercontent.com/stablyai/orca/main/docs/schemas/plugins/orca-plugin.v2.schema.json",
+  "manifestVersion": 2,
+  "id": "annotate",
+  "name": "Annotate Replies",
+  "version": "1.0.0",
+  "description": "Select part of a reply, write a note next to it, and it becomes a tag in the message box. Collect several, then send them together. macOS only. 划词批注：在回复里选中一段，旁边写意见，变成输入框里的小标签，攒几条一起发。",
+  "license": "MIT",
+  "icon": "assets/icon.png",
+  "cover": {
+    "path": "assets/cover.png",
+    "alt": "A selected sentence in a reply with a small box above it for the note, and an earlier note as a tag in the message box."
+  },
+  "screenshots": [
+    {
+      "path": "assets/en-1.png",
+      "alt": "An Orca chat with a selected sentence and a small box above it to write a note in.",
+      "caption": "Select a passage, press Annotate, write."
+    },
+    {
+      "path": "assets/en-2.png",
+      "alt": "The message box with two tags. The pointer rests on one of them and a small card shows the quote and the note.",
+      "caption": "Notes become tags. Rest the pointer on one to read it."
+    },
+    {
+      "path": "assets/en-3.png",
+      "alt": "The sent message with two cards. The pointer rests on one of them and the same small card shows its note.",
+      "caption": "The same in the message you sent."
+    }
+  ],
+  "repository": "https://github.com/Elio2000/orca-annotate",
+  "engines": {
+    "orca": ">=1.4.312"
+  },
+  "execution": "trusted-worker",
+  "pluginApi": 1,
+  "main": "worker.mjs",
+  "contributes": {
+    "commands": [
+      {
+        "id": "annotate.check",
+        "title": "Annotate Replies: Check setup"
+      }
+    ],
+    "statusBarItems": [
+      {
+        "id": "annotate",
+        "text": "Annotate",
+        "icon": "edit",
+        "tooltip": "Annotate Replies",
+        "command": "annotate.check"
+      }
+    ]
+  }
+}
