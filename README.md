@@ -42,6 +42,7 @@ Everything it keeps is in `~/.orca-annotate`: the notes (removed after 90 days),
 
 - Tags end in ".md" because they are files. Orca needs the ending to show them as cards once sent.
 - With other agents the message contains the same file references. I have tried it with Claude only.
+- The button and the box are light or dark as your Mac is, whatever theme Orca has.
 - If a tag cannot be added, for example because the chat runs on another machine, the note is put on the clipboard as text and a line says so.
 - After an update that changes the helper, macOS asks for the permission again, because a newly built program counts as a new one. If the switch is on and Orca's status bar still says the permission is missing, click that line: the old entry is cleared and macOS asks afresh.
 - Orca may change its chat in a way that breaks this. `~/.orca-annotate/log.txt` shows how far it got; please open an issue with the last lines.
